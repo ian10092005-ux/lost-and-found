@@ -1,0 +1,298 @@
+/* -------------------- BODY -------------------- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #fff;
+    color: #121212;
+}
+
+/* -------------------- TOPBAR -------------------- */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+    padding: 12px 40px;
+}
+
+.topbar .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #FFD600;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.topbar .logo-section img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.topbar .dropdown {
+    position: relative;
+}
+
+.topbar .dropbtn {
+    background: #FFD600;
+    color: #000;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s;
+    font-size: 16px;
+}
+
+.topbar .dropbtn:hover {
+    background: #ECCA1D;
+}
+
+.topbar .dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background: #FFD600;
+    min-width: 150px;
+    z-index: 1;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.topbar .dropdown-content a {
+    color: #000;
+    padding: 10px 14px;
+    display: block;
+    text-align: left;
+    text-decoration: none;
+}
+
+.topbar .dropdown-content a:hover {
+    background: #000;
+    color: #FFD600;
+}
+
+.topbar .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* -------------------- MAIN CONTAINER -------------------- */
+.main-container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* -------------------- SIDEBAR -------------------- */
+.sidebar {
+    width: 220px;
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 20px;
+    height: calc(100vh - 60px); 
+    box-sizing: border-box;
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    padding: 12px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #FFD700;
+    color: #121212;
+}
+
+/* -------------------- CONTENT -------------------- */
+.content {
+    flex: 1;
+    padding: 20px;
+    overflow: auto;
+    background: #f4f4f4;
+    color: #121212;
+}
+
+.content h2 {
+    color: #FFD700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* -------------------- TABLE -------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #2a2a2a;
+    color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+}
+
+table th {
+    background-color: #FFD700;
+    color: #121212;
+}
+
+table tr:nth-child(even) {
+    background-color: #FFD700;
+    color: #121212;
+}
+
+table tr:nth-child(odd) {
+    color: #fff;
+}
+
+table a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* -------------------- ICON HOVER EFFECTS -------------------- */
+table a.edit-icon:hover {
+    color: #4CAF50;
+    transform: scale(1.2);
+    display: inline-block;
+    transition: 0.2s;
+}
+
+table a.delete-icon:hover {
+    color: #F44336;
+    transform: scale(1.2);
+    display: inline-block;
+    transition: 0.2s;
+}
+
+/* -------------------- TRASHBIN BUTTONS (TEXT ONLY) -------------------- */
+.trashbin-table a.restore-btn,
+.trashbin-table a.delete-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.trashbin-table a.restore-btn {
+    color: #28a745;
+}
+
+.trashbin-table a.restore-btn:hover {
+    color: #218838;
+    transform: scale(1.1);
+}
+
+.trashbin-table a.delete-btn {
+    color: #dc3545;
+}
+
+.trashbin-table a.delete-btn:hover {
+    color: #c82333;
+    transform: scale(1.1);
+}
+
+/* -------------------- EDIT USER FORM -------------------- */
+.content form {
+    max-width: 500px;
+    margin: 20px auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.content form h2 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 20px;
+}
+
+.content form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #FFD700;
+}
+
+.content form input,
+.content form select {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+    background-color: #333;
+    color: #fff;
+}
+
+.content form input:focus,
+.content form select:focus {
+    outline: 2px solid #FFD700;
+}
+
+.content form button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    background-color: #FFD700;
+    color: #121212;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.content form button:hover {
+    background-color: #ECCA1D;
+}
+
+/* Optional: Back button */
+.content .back-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 14px;
+    background-color: #FFD700;
+    color: #121212;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.content .back-btn:hover {
+    background-color: #ECCA1D;
+}
+
+/* -------------------- TOAST NOTIFICATION -------------------- */
+.toast-inline {
+    position: absolute; /* make it float */
+    top: 60px; /* below the Trashbin header (adjust as needed) */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    opacity: 1;
+    transition: opacity 0.5s ease;
+    z-index: 1000;
+}

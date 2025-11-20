@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: #f4f4f4;
+}
+
+.container { 
+  position: relative; 
+  width: 100%; 
+  height: 100%; 
+  overflow: hidden; 
+}
+
+.welcome {
+  position: absolute; 
+  top: 0; 
+  left: 0; 
+  width: 50%; 
+  height: 100%;
+  background: #FFD600; 
+  display: flex; 
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  text-align: center;
+  padding: 40px; 
+  transition: left .6s ease-in-out;
+  z-index: 1;
+  border-radius: 15px;
+}
+
+.branding {
+  display: flex; 
+  align-items: center; 
+  gap: 15px; 
+  margin-bottom: 100px;
+  transform: translateY(-20px);
+}
+
+.branding img {
+  width: 80px; 
+  height: 80px; 
+  object-fit: contain;
+}
+
+.branding h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.welcome h2 {
+  margin: 10px 0;
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.welcome p { 
+  margin: 10px 0; 
+  font-size: 18px; 
+}
+
+.welcome button {
+  margin-top: 18px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+  background: #000; 
+  color: #fff; 
+  font-weight: 700; 
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-bottom: 150px;
+}
+
+.welcome button:hover { 
+  background: #333; 
+}
+
+.card {
+  position: absolute; 
+  top: 50%; 
+  transform: translate(-50%, -50%);
+  width: 320px; 
+  max-width: 86vw;
+  padding: 28px; 
+  background: #FFD600; 
+  border-radius: 12px; 
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,.12);
+  transition: left .6s ease-in-out;
+  z-index: 2;
+}
+
+.card h2 { 
+  margin: 0 0 18px; 
+}
+
+.card input {
+  display: block; 
+  width: 100%; 
+  margin: 14px 0; 
+  padding: 10px 2px;
+  border: none; 
+  border-bottom: 2px solid #000; 
+  background: transparent; 
+  outline: none;
+}
+
+.card button {
+  margin-top: 14px; 
+  width: 100%; 
+  padding: 10px; 
+  border: none; 
+  border-radius: 6px;
+  background: #000; 
+  color: #fff; 
+  font-weight: 700; 
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card button:hover { 
+  background: #333; 
+}
+
+.google-btn { 
+  background: #fff; 
+  color: #444; 
+  border: 1px solid #ccc; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
+.google-btn img { 
+  height: 18px; 
+  margin-right: 10px; 
+}
+
+
+.forgot-password {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.forgot-password a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+
+.welcome { left: 0; }
+.login-card { left: 75%; }
+.register-card { left: -50%; }
+
+.container.active .welcome { left: 50%; }
+.container.active .login-card { left: 150%; }
+.container.active .register-card { left: 25%; }
+
+
